@@ -1,12 +1,6 @@
 # Travel and Tourism Management System MERN
 #  MERN Travel & Tourism Application – End-to-End DevOps Project
 
-![DevOps](https://img.shields.io/badge/Domain-DevOps-blue)
-![AWS](https://img.shields.io/badge/Cloud-AWS-orange)
-![Docker](https://img.shields.io/badge/Container-Docker-blue)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-green)
-![Monitoring](https://img.shields.io/badge/Monitoring-Prometheus%20%7C%20Grafana-orange)
-
 ##  Project Overview
 
 This project demonstrates the end-to-end DevOps implementation of a MERN Stack Travel & Tourism web application.
