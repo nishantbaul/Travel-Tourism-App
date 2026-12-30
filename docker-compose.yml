@@ -1,0 +1,30 @@
+services:
+  backend: 
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: travel-backend
+    restart: always
+    env_file: 
+      - .env
+    expose:
+      - "5000"
+    networks:
+      - travel-network
+  
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: travel-frontend
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - travel-network
+
+networks:
+  travel-network:
+    driver: bridge
